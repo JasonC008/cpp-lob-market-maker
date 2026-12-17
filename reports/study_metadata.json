@@ -1,0 +1,30 @@
+{
+  "calib_dates": [
+    "2026-12-12"
+  ],
+  "oos_dates": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "btc_ticks_oos": 4068269,
+  "eth_ticks_oos": 1943721,
+  "btc_l2": {
+    "symbol": "BTCUSDT",
+    "n_snapshots": 8,
+    "median_spread_bps": 0.0021966693448323906,
+    "median_bbo_qty": 1.0741825,
+    "median_top5_qty": 1.314165,
+    "mean_abs_bbo_imbalance": 0.6955277822459468,
+    "mean_abs_micro_shift_bps": 0.0007639243749909756
+  },
+  "eth_l2": {
+    "symbol": "ETHUSDT",
+    "n_snapshots": 8,
+    "median_spread_bps": 0.06860145640885716,
+    "median_bbo_qty": 7.299925,
+    "median_top5_qty": 14.125,
+    "mean_abs_bbo_imbalance": 0.6943094285220415,
+    "mean_abs_micro_shift_bps": 0.25435899319738525
+  }
+}
